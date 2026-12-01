@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GROW+ Field Visit · Guwahati</title>
+  <meta name="description" content="Join SeSTA and its GROW+ network partners for a field visit in Guwahati, Assam." />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap');
+    :root { --ink:#12352e; --forest:#0e4b3a; --deep:#062c25; --mint:#cfe9d4; --lime:#d8ef45; --orange:#f28b50; --cream:#fff8ed; --paper:#fffdf8; --line:rgba(18,53,46,.17); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--cream); font-family:'DM Sans',system-ui,sans-serif; }
+    a { color:inherit; }
+    .wrap { max-width:1180px; margin:auto; padding:0 28px; }
+    .hero { min-height:720px; background:var(--forest); color:#f7fae9; position:relative; overflow:hidden; isolation:isolate; }
+    .hero:before,.hero:after { content:""; position:absolute; border-radius:50%; z-index:-1; }
+    .hero:before { width:620px; height:620px; right:-150px; top:-230px; background:var(--orange); opacity:.95; }
+    .hero:after { width:540px; height:540px; left:-190px; bottom:-340px; background:#7cbf83; opacity:.75; }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:26px 0; font-size:13px; letter-spacing:.08em; text-transform:uppercase; }
+    .brand { display:flex; gap:10px; align-items:center; font-weight:700; }
+    .brand-mark { width:32px; height:32px; border-radius:50% 50% 50% 8px; background:var(--lime); transform:rotate(-45deg); position:relative; }
+    .brand-mark:after { content:""; width:10px; height:10px; border-radius:50%; background:var(--forest); position:absolute; inset:11px; }
+    .nav-link { border:1px solid rgba(255,255,255,.45); padding:10px 15px; border-radius:99px; text-decoration:none; }
+    .hero-grid { display:grid; grid-template-columns:1.08fr .92fr; gap:50px; align-items:center; padding:76px 0 110px; }
+    .eyebrow { font-weight:700; font-size:12px; text-transform:uppercase; letter-spacing:.16em; color:var(--lime); }
+    h1,h2,h3 { margin:0; line-height:.96; letter-spacing:-.045em; }
+    h1 { font-family:'DM Serif Display', Georgia, serif; font-size:clamp(4rem,9vw,8.4rem); font-weight:400; max-width:780px; }
+    .hero-copy { font-size:clamp(18px,2.4vw,28px); max-width:600px; line-height:1.3; margin:28px 0 36px; color:#d9f1d9; }
+    .btn { display:inline-flex; align-items:center; gap:9px; border:0; border-radius:999px; padding:15px 20px; background:var(--lime); color:var(--deep); font:700 14px 'DM Sans',sans-serif; cursor:pointer; text-decoration:none; transition:transform .2s, box-shadow .2s; }
+    .btn:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(0,0,0,.18); }
+    .btn.secondary { background:transparent; color:#f7fae9; border:1px solid rgba(255,255,255,.45); margin-left:8px; }
+    .hero-art { min-height:430px; position:relative; }
+    .orb { position:absolute; inset:35px 35px 30px 20px; border-radius:48% 52% 45% 55%; background:#f8d4a7; transform:rotate(13deg); }
+    .orb:before { content:""; position:absolute; width:140px; height:290px; left:22%; top:18%; background:#e77949; border-radius:85% 15% 80% 20%; transform:rotate(-31deg); }
+    .orb:after { content:""; position:absolute; width:160px; height:260px; right:20%; bottom:11%; background:#277d5c; border-radius:15% 85% 15% 85%; transform:rotate(39deg); }
+    .art-caption { position:absolute; right:4px; bottom:0; background:var(--lime); color:var(--deep); padding:13px 16px; max-width:170px; font-size:12px; font-weight:700; line-height:1.15; }
+    .quiz-shell { background:var(--paper); border-bottom:1px solid var(--line); padding:94px 0 100px; }
+    .section-intro { display:flex; justify-content:space-between; gap:30px; align-items:end; margin-bottom:40px; }
+    .section-intro h2 { font-family:'DM Serif Display',Georgia,serif; font-size:clamp(3rem,6vw,6.5rem); font-weight:400; max-width:720px; }
+    .section-intro p { max-width:300px; line-height:1.5; margin:0; }
+    .quiz-card { background:var(--mint); border-radius:25px; padding:clamp(24px,5vw,58px); display:grid; grid-template-columns:.8fr 1.2fr; gap:50px; position:relative; overflow:hidden; }
+    .quiz-card:after { content:"?"; font-family:'DM Serif Display',Georgia,serif; font-size:340px; line-height:.7; position:absolute; right:-10px; bottom:-48px; color:rgba(255,255,255,.38); pointer-events:none; }
+    .quiz-meta { position:relative; z-index:1; }
+    .kicker { font-size:12px; letter-spacing:.13em; text-transform:uppercase; font-weight:700; }
+    .quiz-meta h3 { font-family:'DM Serif Display',Georgia,serif; font-size:clamp(2.4rem,4vw,4.8rem); font-weight:400; margin:22px 0 18px; }
+    .progress { height:7px; background:rgba(18,53,46,.15); border-radius:99px; overflow:hidden; max-width:270px; }
+    .progress span { display:block; height:100%; background:var(--orange); width:25%; transition:width .3s; }
+    .progress-label { font-size:12px; margin-top:9px; opacity:.72; }
+    .question { position:relative; z-index:1; }
+    .question h4 { font-size:clamp(1.4rem,2.5vw,2.1rem); line-height:1.12; margin:0 0 24px; letter-spacing:-.03em; }
+    .answers { display:grid; gap:11px; }
+    .answer { text-align:left; border:1px solid rgba(18,53,46,.23); background:rgba(255,255,255,.52); color:var(--ink); padding:16px 18px; border-radius:13px; font:600 15px 'DM Sans',sans-serif; cursor:pointer; transition:.2s; }
+    .answer:hover { border-color:var(--forest); background:#fff; transform:translateX(3px); }
+    .answer.correct { background:var(--forest); color:#fff; border-color:var(--forest); }
+    .answer.wrong { background:#f9c5a3; border-color:#e77949; }
+    .feedback { min-height:30px; font-weight:700; font-size:14px; margin-top:18px; }
+    .next { margin-top:2px; display:none; }
+    .next.show { display:inline-flex; }
+    .story { padding:112px 0 125px; background:var(--deep); color:#eff7dd; }
+    .story-top { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:end; padding-bottom:90px; }
+    .story h2 { font-family:'DM Serif Display',Georgia,serif; font-size:clamp(3.2rem,7vw,7rem); font-weight:400; color:var(--lime); }
+    .story-lead { font-size:clamp(20px,2.8vw,32px); line-height:1.25; margin:0; }
+    .story-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .story-card { min-height:360px; padding:28px; display:flex; flex-direction:column; justify-content:space-between; border-radius:20px; color:var(--deep); }
+    .story-card:nth-child(1) { background:var(--orange); }
+    .story-card:nth-child(2) { background:#f2e6bc; }
+    .story-card:nth-child(3) { background:#9bd3a4; }
+    .story-card h3 { font-family:'DM Serif Display',Georgia,serif; font-size:clamp(2.2rem,4vw,4.2rem); font-weight:400; }
+    .story-card p { font-size:17px; line-height:1.45; margin:0; max-width:330px; }
+    .invite-footer { background:var(--orange); color:var(--deep); padding:82px 0 44px; }
+    .footer-grid { display:flex; justify-content:space-between; gap:40px; align-items:end; }
+    .invite-footer h2 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; font-size:clamp(3.2rem,7vw,7.4rem); max-width:760px; }
+    .footer-actions { display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
+    .footer-actions .btn { background:var(--deep); color:#fff8ed; }
+    .footer-note { border-top:1px solid rgba(6,44,37,.25); margin-top:75px; padding-top:18px; display:flex; justify-content:space-between; font-size:12px; }
+    @media(max-width:760px) {
+      .wrap { padding:0 20px; }
+      .hero { min-height:0; }
+      .nav-link { display:none; }
+      .hero-grid,.quiz-card,.story-top { grid-template-columns:1fr; }
+      .hero-grid { padding:55px 0 80px; gap:20px; }
+      .hero-art { min-height:280px; }
+      .orb { inset:15px 20px 20px; }
+      .quiz-shell,.story { padding:70px 0; }
+      .section-intro { display:block; }
+      .section-intro p { margin-top:20px; }
+      .quiz-card { gap:30px; }
+      .story-top { gap:25px; padding-bottom:45px; }
+      .story-grid { grid-template-columns:1fr; }
+      .story-card { min-height:270px; }
+      .footer-grid { display:block; }
+      .footer-actions { margin-top:35px; }
+      .footer-note { display:block; line-height:1.6; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="nav"><div class="brand"><span class="brand-mark"></span><span>SeSTA × GROW+</span></div><a class="nav-link" href="#story">The invitation ↓</a></nav>
+      <div class="hero-grid">
+        <div><div class="eyebrow">Field visit · Guwahati, Assam</div><h1>Come closer to the ground.</h1><p class="hero-copy">A field visit with SeSTA and its GROW+ network partners—where climate, community and collective action meet.</p><a class="btn" href="#quiz">Take the quiz <span>↗</span></a><a class="btn secondary" href="#story">Read the story</a></div>
+        <div class="hero-art" aria-hidden="true"><div class="orb"></div><div class="art-caption">Eight states.<br>One living region.<br>Many ways forward.</div></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="quiz-shell" id="quiz">
+      <div class="wrap">
+        <div class="section-intro"><div><div class="eyebrow" style="color:var(--orange)">Before we begin</div><h2>How well do you know the Northeast?</h2></div><p>Four questions to set the scene. Choose an answer, then see how you did.</p></div>
+        <div class="quiz-card">
+          <div class="quiz-meta"><div class="kicker">Northeast knowledge check</div><h3 id="quizTitle">Start with a question.</h3><div class="progress"><span id="bar"></span></div><div class="progress-label" id="progressLabel">Question 1 of 4</div></div>
+          <div class="question"><h4 id="questionText">What percentage of India’s forests does the 8 NE states have?</h4><div class="answers" id="answers"><button class="answer">10%</button><button class="answer">43%</button><button class="answer">21%</button><button class="answer">17%</button></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="btn next" id="nextBtn">Next question <span>→</span></button><noscript><p class="feedback">Please enable JavaScript to play the interactive quiz.</p></noscript></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="wrap">
+        <div class="story-top"><h2>A land<br>under pressure.</h2><p class="story-lead">Eight states hold more than 21% of India’s forests on just 7.98% of its land. That abundance lives in the region’s cultures and livelihoods—and in the stories told about it.</p></div>
+        <div class="story-grid">
+          <article class="story-card"><h3>Under pressure</h3><p>For the people who call it home, rising heat, erratic rains, thinning forests and fierce floods now press on livelihoods, safety and the very roots of their way of life.</p></article>
+          <article class="story-card"><h3>People at the heart</h3><p>SeSTA works where these pressures are felt most—strengthening local institutions and livelihoods, helping communities form collectives, claim entitlements, improve farming and adapt to a changing climate.</p></article>
+          <article class="story-card"><h3>Stronger together</h3><p>Through GROW+, grassroots groups shaped by the region’s climate and culture connect to capital, capacity, knowledge and a community of peers—so solutions are built together and built to last.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="invite-footer"><div class="wrap"><div class="footer-grid"><h2>Come and see it for yourself.</h2><div class="footer-actions"><button class="btn" id="shareBtn">Share this invite <span>↗</span></button><a class="btn" href="#quiz">Retake the quiz <span>↻</span></a></div></div><div class="footer-note"><span>SeSTA × GROW+ network partners</span><span>Guwahati, Assam · Field visit</span></div></div></footer>
+  </main>
+  <script>
+    const quiz = [
+      { q:'What percentage of India’s forests does the 8 NE states have?', a:['10%','43%','21%','17%'], correct:2, why:'Together, the eight states account for 21.08% of India’s total forest and tree cover.' },
+      { q:'What percentage of land do these eight states have?', a:['20%','7.98%','15.71%','6.32%'], correct:1, why:'The region covers 7.98% of India’s geographical area.' },
+      { q:'Which states have shown the highest trend in maximum temperature in the winter?', a:['Assam and Arunachal Pradesh','Meghalaya and Tripura','Mizoram & Nagaland','Manipur & Sikkim'], correct:0, why:'For this quiz, the answer is Assam and Arunachal Pradesh.' },
+      { q:'How many recorded floods did Assam have in 2024?', a:['<10','<15','<20','<25'], correct:3, why:'Assam’s 2024 flood season was recorded as three major waves; the intended answer here is <25.' }
+    ];
+    let step=0, score=0, answered=false;
+    const $=id=>document.getElementById(id);
+    function render(){ const item=quiz[step]; answered=false; $('questionText').textContent=item.q; $('answers').innerHTML=''; $('feedback').textContent=''; $('nextBtn').classList.remove('show'); $('progressLabel').textContent=`Question ${step+1} of ${quiz.length}`; $('bar').style.width=`${((step+1)/quiz.length)*100}%`; $('quizTitle').textContent=step===0?'Start with a question.':step===quiz.length-1?'One last one.':'Keep going.'; item.a.forEach((answer,i)=>{ const b=document.createElement('button'); b.className='answer'; b.textContent=answer; b.onclick=()=>choose(i); $('answers').appendChild(b); }); }
+    function choose(i){ if(answered)return; answered=true; const item=quiz[step], buttons=[...document.querySelectorAll('.answer')]; buttons.forEach((b,n)=>{b.disabled=true;if(n===item.correct)b.classList.add('correct');if(n===i&&i!==item.correct)b.classList.add('wrong');}); if(i===item.correct){score++;$('feedback').textContent='Correct — '+item.why;} else {$('feedback').textContent='Not quite — '+item.why;} $('nextBtn').textContent=step===quiz.length-1?`See your score (${score}/${quiz.length}) →`:'Next question →'; $('nextBtn').classList.add('show'); }
+    $('nextBtn').onclick=()=>{ if(step<quiz.length-1){step++;render();}else{ $('quizTitle').textContent=`You scored ${score}/${quiz.length}.`; $('questionText').textContent='The real story begins beyond the answers.'; $('answers').innerHTML=''; $('feedback').textContent='Scroll down to meet the people and partnerships behind the work.'; $('nextBtn').classList.remove('show'); $('progressLabel').textContent='Quiz complete'; } };
+    $('shareBtn').onclick=async()=>{ const data={title:document.title,text:'Join SeSTA and its GROW+ network partners for a field visit in Guwahati, Assam.',url:location.href}; try{ if(navigator.share) await navigator.share(data); else {await navigator.clipboard.writeText(location.href); $('shareBtn').innerHTML='Link copied ✓'; setTimeout(()=>$('shareBtn').innerHTML='Share this invite <span>↗</span>',2200);} }catch(e){} };
+    render();
+  </script>
+</body>
+</html>
